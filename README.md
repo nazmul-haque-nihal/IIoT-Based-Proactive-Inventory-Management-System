@@ -1,4 +1,5 @@
 # IIoT-Based Proactive Inventory Management System
+<img width="808" height="730" alt="Screenshot_20251216_144659" src="https://github.com/user-attachments/assets/2ed9154e-a6e5-4833-982c-a0a27a72f07b" />
 
 Welcome to the IIoT-Based Proactive Inventory Management System project. This repository contains all the software needed to run a complete, end-to-end inventory tracking system using RFID, a cloud database, and a real-time web dashboard.
 
